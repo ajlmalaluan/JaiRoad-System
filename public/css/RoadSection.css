@@ -1,0 +1,37 @@
+.records-head, .record-row { 
+    grid-template-columns: 1.9fr 0.9fr 1fr 1fr 1fr 100px;
+}
+
+.road-name-main { font-weight: 600; color: #1e293b; margin-bottom: 0.125rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.road-id-sub { font-size: 0.7rem; color: #94a3b8; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.spatial-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    background: #ecfdf5;
+    color: #059669;
+    border: 1px solid #05966920;
+    border-radius: 99px;
+    font-size: 13px;
+    font-weight: 700;
+    width: fit-content;
+}
+
+@media (max-width: 1024px) { 
+    .records-head { display: none !important; }
+    .record-row { 
+        grid-template-columns: 1fr !important; 
+        gap: 12px; 
+        padding: 20px 16px; 
+        background: white;
+        border-radius: 16px;
+        margin-bottom: 12px;
+        border: 1px solid #f1f5f9;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+    } 
+    .road-name-main { font-size: 15px; font-weight: 700; color: #1e293b; }
+    .road-id-sub { font-size: 11px; margin-top: 2px; }
+    .spatial-badge { padding: 4px 12px; font-size: 11px; }
+}

@@ -1,0 +1,25 @@
+/* Maintenance Project Specific Styles */
+.records-head, .record-row { 
+    grid-template-columns: 2fr 1fr 1fr 1.1fr 1.5fr 0.8fr; 
+}
+
+.proj-name-main { font-weight: 600; color: #1e293b; margin-bottom: 0.125rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.proj-id-sub { font-size: 0.7rem; color: #94a3b8; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+@media (max-width: 1024px) { 
+    .records-head { display: none !important; }
+    .record-row { 
+        grid-template-columns: 1fr !important; 
+        gap: 10px; 
+        padding: 20px 16px; 
+        background: white;
+        border-radius: 16px;
+        margin-bottom: 12px;
+        border: 1px solid #f1f5f9;
+    } 
+    .proj-name-main { font-size: 15px; font-weight: 700; }
+    .proj-id-sub { font-size: 11px; margin-top: 2px; }
+    .record-row > .col {
+        font-size: 13px;
+    }
+}

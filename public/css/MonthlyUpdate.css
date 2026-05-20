@@ -1,0 +1,9 @@
+/* Monthly Updates Specific Styles */
+.monthly-page .records-head, .monthly-page .record-row { grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1.5fr 0.8fr; }
+@media (max-width: 1024px) { 
+    .monthly-page .record-row { 
+        grid-template-columns: 1fr !important; 
+        gap: 12px; 
+        padding: 20px 16px; 
+    } 
+}
